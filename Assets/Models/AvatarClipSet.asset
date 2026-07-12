@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 963ad8f6288a78841a6bfcfc4258caf8, type: 3}
+  m_Name: AvatarClipSet
+  m_EditorClassIdentifier: Assembly-CSharp::MathMentor.Avatar.AvatarClipSet
+  Idle: {fileID: -203655887218126122, guid: 27dd038e87bbadb41b6a505e30726046, type: 3}
+  Thinking: {fileID: -203655887218126122, guid: df9d4e25c90193143b62dcdbfb1f3ecd, type: 3}
+  Teaching: {fileID: -203655887218126122, guid: 04974669673e4f74c9721bb7aa375ae6, type: 3}
+  Happy: {fileID: -203655887218126122, guid: 223dfd1b66653ad458820c4e382a193e, type: 3}
+  Concerned: {fileID: -203655887218126122, guid: 82036aba7f45aa748bbf8c0775a3731d, type: 3}
+  Angry: {fileID: -203655887218126122, guid: 7605d94a0d3dc1b4d9cb7458b2d95c87, type: 3}
