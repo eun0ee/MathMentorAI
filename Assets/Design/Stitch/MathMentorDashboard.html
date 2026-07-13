@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&amp;family=Lexend:wght@600&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;family=Nanum+Gothic:wght@400;700;800&amp;family=Gowun+Dodum&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#261a00",
+                        "outline-variant": "#d4c5ab",
+                        "on-tertiary-container": "#006419",
+                        "secondary-fixed-dim": "#ffb59e",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdbd0",
+                        "surface-container-low": "#f5f4ec",
+                        "surface-variant": "#e4e3db",
+                        "tertiary-fixed-dim": "#78dc77",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#dcdad2",
+                        "background": "#fbf9f1",
+                        "on-secondary-fixed": "#3a0b00",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#94f990",
+                        "on-surface": "#1b1c17",
+                        "on-secondary-fixed-variant": "#7f2a0d",
+                        "error": "#ba1a1a",
+                        "outline": "#827660",
+                        "on-secondary-container": "#722104",
+                        "primary-fixed": "#ffdf9e",
+                        "primary": "#785900",
+                        "surface-container-highest": "#e4e3db",
+                        "on-error-container": "#93000a",
+                        "surface": "#fbf9f1",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#5b4300",
+                        "on-tertiary-fixed-variant": "#005313",
+                        "primary-container": "#ffc107",
+                        "primary-fixed-dim": "#fabd00",
+                        "surface-container": "#f0eee6",
+                        "tertiary": "#006e1c",
+                        "on-surface-variant": "#4f4632",
+                        "secondary": "#9f4122",
+                        "inverse-surface": "#30312c",
+                        "on-background": "#1b1c17",
+                        "surface-bright": "#fbf9f1",
+                        "tertiary-container": "#7ce17b",
+                        "surface-tint": "#785900",
+                        "inverse-primary": "#fabd00",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f3f1e9",
+                        "surface-container-high": "#eae8e0",
+                        "secondary-container": "#fd8863",
+                        "on-primary-container": "#6d5100"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "md": "24px",
+                        "lg": "48px",
+                        "margin-desktop": "64px",
+                        "xs": "4px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-bold": ["Lexend"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "korean-friendly": ["Gowun Dodum", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["20px", { "lineHeight": "30px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "800" }]
+                    },
+                    "boxShadow": {
+                        'soft': '0 4px 12px rgba(255,138,101,0.08)',
+                        'button-pressed': 'inset 0 2px 4px rgba(0,0,0,0.1)',
+                    }
+                }
+            }
+        }
+    }catch(_e){}</script><meta charset="utf-8"></head><body class="bg-background text-on-surface min-h-screen flex flex-col font-body-md overflow-x-hidden bg-pattern">
+<!-- Global Header (TopAppBar) -->
+<header class="w-full top-0 bg-background shadow-soft z-50 sticky px-margin-desktop py-base border-b-2 border-primary-fixed">
+<div class="flex justify-between items-center w-full max-w-[1440px] mx-auto h-20">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-4xl text-primary" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<span class="font-display-lg text-display-lg text-primary tracking-tight whitespace-nowrap">Math Mentor</span>
+</div>
+<div class="flex-grow flex justify-center items-center">
+<p class="font-korean-friendly text-headline-md font-bold text-on-surface-variant bg-surface-container px-6 py-2 rounded-full shadow-sm border-2 border-outline-variant/30">
+                    AI가 읽은 풀이 과정이 맞는지 확인해 주세요.
+                </p>
+</div>
+<div class="flex gap-4">
+<button class="p-2 rounded-full hover:bg-primary-container/20 transition-colors text-primary active:translate-y-0.5"><span class="material-symbols-outlined">help</span></button>
+<button class="p-2 rounded-full hover:bg-primary-container/20 transition-colors text-primary active:translate-y-0.5"><span class="material-symbols-outlined">settings</span></button>
+</div>
+</div>
+</header>
+<!-- Main Content Grid -->
+<main class="flex-grow max-w-[1440px] mx-auto w-full px-margin-desktop py-md grid grid-cols-1 lg:grid-cols-12 gap-gutter relative">
+<!-- Left Column: Cameras -->
+<aside class="lg:col-span-3 flex flex-col gap-6 h-full">
+<!-- Student Camera -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-soft p-4 flex flex-col items-center justify-center relative overflow-hidden border-2 border-outline-variant/30 card-depth h-48">
+<div class="absolute top-2 left-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-label-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">videocam</span> Student
+                </div>
+<div class="w-full h-full bg-surface-container rounded-xl flex items-center justify-center relative group">
+<img alt="Student Camera" class="object-cover w-full h-full rounded-xl opacity-80" data-alt="A smiling young elementary school student looking enthusiastically at the camera, brightly lit in a cheerful classroom setting. The image should have a soft, warm, friendly educational aesthetic with pastel colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBSmmIqpJc9IY2q31UCqJ6DwMgTo0SRgSasOfHDLnj8644hafoRIYRNwPfFsN6djdqnk3kRJ5t0lK-HqXnJZRLBYhHnPXOExil3MHFIoN-LNs6LdbMq0VkIfZyK5BaA5oWaZUQcFzijMjYth5KRppdaefao9lNdoiSua8Tttmd4QgJaSCX1F4rzLQgYH_AEJpNWH8csiRSXPVPGbQMQn1D2JXRjpg9IHYd-Vb-B0fQT0VagBTXJC9pdQ">
+<div class="absolute inset-0 bg-primary-container/10 hidden group-hover:block rounded-xl transition-colors"></div>
+</div>
+</div>
+<!-- Notebook Scanner -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-soft p-4 flex flex-col items-center justify-center flex-grow relative overflow-hidden border-4 border-primary-container card-depth">
+<div class="absolute top-3 left-3 bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-label-bold flex items-center gap-1 z-10 shadow-sm">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">document_scanner</span> Scanner Active
+                </div>
+<div class="w-full h-full bg-surface-container-low rounded-xl flex items-center justify-center relative overflow-hidden">
+<img alt="Notebook Scanner" class="object-cover w-full h-full rounded-xl" data-alt="A close-up view of a child's handwritten math problem on lined notebook paper. The handwriting is slightly messy but legible, typical of a 3rd grader. A glowing, soft yellow scanning light sweeps across the page. Warm, bright lighting, educational context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgotx56QfvTv7izD3cXpSq0sqWHXWYyRrYT1JQ6Qkzlaq9N69TB8DnoS46jZjzK_pngGBXlvFn4XKCEfOqctlYvgXrs4lfYdzyAUOCFpoXZg94L9Izenm-yL3CGmqTmZilhpCKYDC0FlRDZNrszOF_UL96bbVMPwte2pzx7md-NFSOiNmaIrszEUrcZ8rzpMXqDbZXGVQRTewa76NlrX-vWgDESd_L_4832h50tGzuhnMltBr59QqXBQ">
+<!-- Scanning effect overlay -->
+<div class="absolute top-0 left-0 w-full h-1 bg-primary/50 shadow-[0_0_8px_2px_rgba(255,193,7,0.5)] animate-[scan_3s_ease-in-out_infinite]"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl shadow-soft p-4 flex flex-col items-center justify-center aspect-video relative overflow-hidden border-2 border-outline-variant/30 card-depth">
+    <div class="absolute top-2 left-3 bg-surface-container-high text-on-surface-variant px-3 py-1 rounded-full text-xs font-label-bold flex items-center gap-1">
+        <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">image</span> Captured View
+    </div>
+    <div class="w-full h-full bg-surface-container-low rounded-xl flex flex-col items-center justify-center border-2 border-dashed border-outline-variant/50">
+        <span class="material-symbols-outlined text-4xl text-outline-variant mb-2">add_a_photo</span>
+        <p class="text-xs text-on-surface-variant font-korean-friendly">촬영된 이미지가 여기에 표시됩니다</p>
+    </div>
+</div></aside>
+<!-- Center Column: Avatar & Controls -->
+<section class="lg:col-span-5 flex flex-col gap-4 relative">
+<!-- 3D Avatar Area -->
+<div class="flex-grow rounded-3xl bg-surface-container-lowest/50 backdrop-blur-sm border-2 border-outline-variant/20 shadow-inner overflow-hidden relative flex flex-col justify-end items-center pb-8 min-h-[500px]">
+<!-- Placeholder for actual 3D character -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-[200px] text-primary/20">smart_toy</span>
+</div>
+<img alt="Tutor Avatar" class="w-3/4 max-w-[300px] z-10 animate-bounce hover:scale-105 transition-transform duration-300" data-alt="A friendly, 3D animated, cartoonish robot tutor character standing in the center. The robot is brightly colored in yellows and oranges, looking helpful and engaging, designed to appeal to elementary school children. Soft lighting, clean bright background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3FuNLVt3khqElt5Zn6wOc2UFQVB46tAZdNPdcRumQA8nyJYJe9RjAnNtVuVg3en9sfaV5iUae9a1-q7HtQ1ukdtxuQcQKsJ3O0OrWTVV5uvujGKVmrlsXINinXvciLsBfU_ymg738vCbuiVTpgNjoKv5GMwOIyUUbeYH1SP66-NbNHt2CrZH-rTXcsP8WTnqBsIDd8paH6fc_8s8aYdNnf71z3cQuhuGFIV_dXKs3I2w5tbcj0aGZPg" style="animation-duration: 3s;">
+</div>
+<!-- Subtitle Bar -->
+<div class="bg-surface-container-lowest shadow-soft rounded-2xl p-4 border-2 border-primary-fixed/50 mx-4 -mt-16 z-20 relative card-depth text-center">
+<p class="font-korean-friendly text-headline-md font-bold text-primary animate-pulse">
+                    "풀이 과정을 잘 읽었어요! 확인해 볼까요?"
+                </p>
+</div>
+<!-- Action Buttons -->
+<div class="flex justify-center gap-4 mt-4 z-20">
+<button class="btn-squishy bg-surface-container-lowest border-2 border-outline-variant/30 shadow-sm hover:bg-surface-container-high text-on-surface-variant font-label-bold py-3 px-6 rounded-2xl flex flex-col items-center gap-2 border-b-4">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+                    Capture Problem
+                </button>
+<button class="btn-squishy bg-primary-container border-2 border-primary shadow-sm hover:bg-primary-fixed-dim text-on-primary-container font-label-bold py-3 px-6 rounded-2xl flex flex-col items-center gap-2 border-b-4 border-b-primary">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">mic</span>
+                    Voice Record
+                </button>
+<button class="btn-squishy bg-surface-container-lowest border-2 border-outline-variant/30 shadow-sm hover:bg-surface-container-high text-on-surface-variant font-label-bold py-3 px-6 rounded-2xl flex flex-col items-center gap-2 border-b-4">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+                    Send Message
+                </button>
+</div>
+</section>
+<!-- Right Column: Explanations & Feedback -->
+<aside class="lg:col-span-4 flex flex-col gap-6">
+<!-- Teacher Speech Bubble -->
+<div class="bg-secondary-fixed shadow-soft rounded-3xl rounded-tl-sm p-6 relative border-2 border-secondary-fixed-dim card-depth">
+<div class="flex items-start gap-4 mb-2">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">school</span>
+<h3 class="font-headline-md text-headline-md text-on-secondary-container">Teacher's Note</h3>
+</div>
+<p class="font-korean-friendly text-body-lg text-on-secondary-fixed font-bold leading-relaxed">
+                    AI가 사진을 보고 식을 이렇게 이해했어요. 화면에 적힌 식과 내 공책의 식이 똑같은지 비교해 보세요!
+                </p>
+<!-- Decorative element -->
+<div class="absolute -top-3 -right-3 text-secondary rotate-12">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<!-- AI Recognition Card -->
+<div class="bg-surface-container-lowest shadow-soft rounded-3xl p-6 flex-grow flex flex-col border-2 border-tertiary-fixed-dim card-depth">
+<div class="flex items-center gap-3 mb-6 bg-tertiary-fixed/20 p-3 rounded-2xl w-fit">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h2 class="font-headline-md text-body-lg font-bold text-on-tertiary-container">AI가 이렇게 풀이 과정을 읽었어요</h2>
+</div>
+<div class="flex-grow flex flex-col justify-center items-center py-8 bg-surface-container rounded-2xl border border-outline-variant/30 mb-6">
+<!-- Extracted Math Formula (Simulated) -->
+<div class="text-display-lg font-display-lg text-primary text-center mb-4 bg-background px-8 py-4 rounded-xl shadow-inner border-2 border-outline-variant/20 font-mono tracking-widest">
+                        24 × 3 = 72
+                    </div>
+<p class="font-korean-friendly text-body-md text-on-surface-variant text-center px-4">
+                        숫자와 기호가 맞게 적혔나요?
+                    </p>
+</div>
+<!-- Feedback Buttons -->
+<div class="flex flex-col gap-3 mt-auto">
+<button class="btn-squishy w-full bg-tertiary-container border-2 border-tertiary-fixed shadow-sm hover:bg-tertiary-fixed text-on-tertiary-container font-headline-md text-headline-md py-4 rounded-2xl flex justify-center items-center gap-2 border-b-4 border-b-tertiary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-korean-friendly">맞아요</span>
+</button>
+<div class="flex gap-3">
+<button class="btn-squishy flex-1 bg-surface-container-high border-2 border-outline-variant/30 hover:bg-surface-variant text-on-surface font-label-bold py-3 rounded-2xl flex justify-center items-center gap-2 border-b-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">replay</span>
+<span class="font-korean-friendly">다시 촬영</span>
+</button>
+<button class="btn-squishy flex-1 bg-surface-container-high border-2 border-outline-variant/30 hover:bg-surface-variant text-on-surface font-label-bold py-3 rounded-2xl flex justify-center items-center gap-2 border-b-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">record_voice_over</span>
+<span class="font-korean-friendly">다시 설명</span>
+</button>
+</div>
+</div>
+</div>
+</aside>
+</main>
+<style>
+        @keyframes scan {
+            0% { top: 0; opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+    </style>
+
+</body></html>
